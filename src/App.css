@@ -1,0 +1,149 @@
+.todocontainer {
+  min-height: 300px;
+  width: 400px;
+  margin-top: 200px;
+  margin-left: 550px;
+  border: 1px solid black;
+  padding: 20px;
+  border-radius: 10px;
+}
+.heading {
+  /* background-color: yellow; */
+  margin-top: 10px;
+  height: 25px;
+  width: 100%;
+  gap: 20px;
+  display: flex;
+  justify-content: space-around;
+}
+.heading input {
+  width: 70%;
+}
+.heading button {
+  width: 20%;
+}
+.taskcontainer {
+  /* background-color: yellow; */
+  border: 1px solid gray;
+  border-radius: 5px;
+  height: 250px;
+  width: 100%;
+  margin-top: 10px;
+  padding: 5px;
+  position: relative;
+}
+.oneTask {
+  height: 20px;
+  width: 95%;
+  border: 1px solid gray;
+  border-radius: 5px;
+  margin-bottom: 2px;
+  padding: 5px;
+}
+.remove {
+  border-radius: 50%;
+  height: 20px;
+  width: 40px;
+  background-color: red;
+  border: none;
+  position: absolute;
+  right: 20px;
+}
+
+nav {
+  background-color: rgb(92, 138, 190);
+  height: 20px;
+  padding: 20px;
+  width: 100%;
+  color: white;
+  text-align: center;
+}
+nav a {
+  color: white;
+  margin: 20px 20px;
+  font-size: 20px;
+  text-decoration: none;
+  font-weight: 800;
+}
+
+.status {
+  /* background-color: pink; */
+  padding: 2px;
+  border-radius: 50px;
+}
+.true {
+  background-color: rgb(106, 181, 106);
+}
+.false {
+  background-color: rgb(215, 99, 99);
+}
+
+.listcontainer {
+  margin-top: 10px;
+  /* height:100px; */
+  width: 100%;
+  border-radius: 20px;
+  border: 2px solid rgb(92, 138, 190);
+  padding: 10px;
+}
+.button-container {
+  display: flex;
+  gap: 15px;
+  margin-left: 10px;
+  margin-top: 10px;
+}
+.list-content {
+  display: flex;
+  flex-direction: column;
+}
+.form {
+  border: 2px solid rgb(92, 138, 190);
+  display: flex;
+  flex-direction: column;
+  width: 400px;
+  margin-top: 20px;
+  padding: 15px;
+  border-radius: 20px;
+}
+.form legend {
+  text-align: center;
+  font-size: 30px;
+  font-weight: bold;
+  color: rgb(34, 81, 134);
+  margin-bottom: 10px;
+  margin-top: 10px;
+}
+.form input,
+select {
+  margin-bottom: 5px;
+  margin-top: 5px;
+  padding: 5px;
+  border-radius: 10px;
+  border: 1px solid grey;
+}
+.form span {
+  font-size: 20px;
+  font-weight: bold;
+  color: rgb(92, 138, 190);
+}
+.form button {
+  margin-top: 10px;
+  margin-bottom: 5px;
+  padding: 8px;
+  border-radius: 10px;
+  border: none;
+  background-color: rgb(92, 138, 190);
+  color: white;
+  font-size: 20px;
+}
+.form button:hover {
+  background-color: rgb(110, 147, 190);
+}
+
+.dball {
+  border: 2px solid rgb(205, 32, 60);
+  /* height: 100px; */
+  padding: 10px;
+  border-radius: 10px;
+  margin-top: 10px;
+}
